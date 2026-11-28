@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\bin\Debug\net8.0\UniversityEventsConsole.exe
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\bin\Debug\net8.0\UniversityEventsConsole.deps.json
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\bin\Debug\net8.0\UniversityEventsConsole.runtimeconfig.json
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\bin\Debug\net8.0\UniversityEventsConsole.dll
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\bin\Debug\net8.0\UniversityEventsConsole.pdb
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\UniversityEventsConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\UniversityEventsConsole.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\UniversityEventsConsole.AssemblyInfo.cs
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\UniversityEventsConsole.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\UniversityEventsConsole.dll
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\refint\UniversityEventsConsole.dll
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\UniversityEventsConsole.pdb
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\UniversityEventsConsole.genruntimeconfig.cache
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\ref\UniversityEventsConsole.dll
+C:\Users\User\source\repos\UniversityEventsConsole\UniversityEventsConsole\obj\Debug\net8.0\Universi.EF543939.Up2Date

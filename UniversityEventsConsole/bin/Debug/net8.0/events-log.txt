@@ -1,0 +1,12 @@
+﻿2026-11-28 16:35 | Add Event | Success
+2026-11-28 16:35 | Add Event | Error: Maksimum iştirakçı sayı 0 və ya mənfi ola bilməz.
+2026-11-28 16:36 | List Events | Success
+2026-11-28 16:36 | List Events | Success
+2026-11-28 16:36 | Add Event | Error: Tədbirin tarixi keçmiş tarix ola bilməz.
+2026-11-28 16:37 | Add Event | Success
+2026-11-28 16:38 | List Events | Success
+2026-11-28 16:38 | Exit | Success
+2026-11-28 16:41 | Add Event | Success
+2026-11-28 16:41 | Add Event | Error: Tədbirin tarixi keçmiş tarix ola bilməz.
+2026-11-28 16:42 | Add Event | Error: Maksimum iştirakçı sayı 0 və ya mənfi ola bilməz.
+2026-11-28 16:42 | Exit | Success
